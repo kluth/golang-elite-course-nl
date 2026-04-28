@@ -1,20 +1,18 @@
-# Elite Go Systems Architect Cursus
+# Level 6: level6
 
-## 🌍 Available Languages
-- 🇬🇧 [English](https://github.com/kluth/golang-elite-course)
-- 🇩🇪 [Deutsch](https://github.com/kluth/golang-elite-course-de)
-- 🇳🇱 [Nederlands](https://github.com/kluth/golang-elite-course-nl)
-- 🇮🇹 [Italiano](https://github.com/kluth/golang-elite-course-it)
-- 🇸🇪 [Svenska](https://github.com/kluth/golang-elite-course-sv)
-- 🇹🇷 [Türkçe](https://github.com/kluth/golang-elite-course-tr)
+Het monster uit de Noordzee! Interfaces scheiden de logica.
 
-Vereisten:
-- **Go**: Versie 1.22+
-- **Git**
+### 📝 Samenvatting
+Impliciete interfaces.
 
-Hoe te beginnen:
-1. Checkout de eerste branch:
-   ```bash
-   git checkout e1973dc3e7dc82e3
-   ```
-2. Lees de `README.md`.
+### ⌨️ Syntaxhulp
+`type I interface { M() }`
+
+### 📚 Beste bronnen
+- [Effective Go: Interfaces](https://golang.org/doc/effective_go#interfaces)
+- [Learn Go with Tests: Mocking](https://quii.gitbook.io/learn-go-with-tests/go-fundamentals/mocking)
+
+## Instructions
+1. Open `assignment.go`.
+2. Implement the task.
+3. `go test -v .`
