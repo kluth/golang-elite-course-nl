@@ -1,20 +1,18 @@
-# Elite Go Systems Architect Cursus
+# Level 15: level15
 
-## 🌍 Available Languages
-- 🇬🇧 [English](https://github.com/kluth/golang-elite-course)
-- 🇩🇪 [Deutsch](https://github.com/kluth/golang-elite-course-de)
-- 🇳🇱 [Nederlands](https://github.com/kluth/golang-elite-course-nl)
-- 🇮🇹 [Italiano](https://github.com/kluth/golang-elite-course-it)
-- 🇸🇪 [Svenska](https://github.com/kluth/golang-elite-course-sv)
-- 🇹🇷 [Türkçe](https://github.com/kluth/golang-elite-course-tr)
+De Schuilplaats! Facade voor eenvoud, Proxy voor beveiliging.
 
-Vereisten:
-- **Go**: Versie 1.22+
-- **Git**
+### 📝 Samenvatting
+Vereenvoudigde toegang.
 
-Hoe te beginnen:
-1. Checkout de eerste branch:
-   ```bash
-   git checkout e1973dc3e7dc82e3
-   ```
-2. Lees de `README.md`.
+### ⌨️ Syntaxhulp
+Wrapper types.
+
+### 📚 Beste bronnen
+- [Facade](https://refactoring.guru/design-patterns/facade/go/example)
+- [Proxy](https://refactoring.guru/design-patterns/proxy/go/example)
+
+## Instructions
+1. Open `assignment.go`.
+2. Implement the task.
+3. `go test -v .`
