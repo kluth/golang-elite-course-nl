@@ -1,20 +1,18 @@
-# Elite Go Systems Architect Cursus
+# Level 12: level12
 
-## 🌍 Available Languages
-- 🇬🇧 [English](https://github.com/kluth/golang-elite-course)
-- 🇩🇪 [Deutsch](https://github.com/kluth/golang-elite-course-de)
-- 🇳🇱 [Nederlands](https://github.com/kluth/golang-elite-course-nl)
-- 🇮🇹 [Italiano](https://github.com/kluth/golang-elite-course-it)
-- 🇸🇪 [Svenska](https://github.com/kluth/golang-elite-course-sv)
-- 🇹🇷 [Türkçe](https://github.com/kluth/golang-elite-course-tr)
+De Meesterbouwer! Gebruik Factory en Builder voor scheepsmodellen.
 
-Vereisten:
-- **Go**: Versie 1.22+
-- **Git**
+### 📝 Samenvatting
+Creatie abstractie.
 
-Hoe te beginnen:
-1. Checkout de eerste branch:
-   ```bash
-   git checkout e1973dc3e7dc82e3
-   ```
-2. Lees de `README.md`.
+### ⌨️ Syntaxhulp
+Interfaces en fluent API.
+
+### 📚 Beste bronnen
+- [Factory Method](https://refactoring.guru/design-patterns/factory-method/go/example)
+- [Builder](https://refactoring.guru/design-patterns/builder/go/example)
+
+## Instructions
+1. Open `assignment.go`.
+2. Implement the task.
+3. `go test -v .`
